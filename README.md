@@ -1,6 +1,6 @@
 # ANAFARTA İHA – Teknofest Savaşan İHA Görev Yazılımı
 
-Bu depo, geçen yıl yarışmada kullanılan yazılımın tamamını içerir. Yeni gelenlerin "ne, nerede, neden" sorusuna cevap bulması için yazıldı. Bilinen hatalar `BILINEN_HATALAR.md` dosyasında, kodu değiştirmeden önce okuyun.
+Bu depo, geçen yıl yarışmada kullanılan yazılımın tamamını içerir. Yeni gelenlerin "ne, nerede, neden" sorusuna cevap bulması için yazıldı.
 
 ## Klasör yapısı
 
@@ -151,7 +151,7 @@ Eskiden Mission Planner üzerinden çalışıyordu, şimdi uçağa doğrudan MAV
 
 Büyük model dosyaları bu depoda **yoktur**, ekibin Drive klasöründe tutulur:
 
-**Drive linki:** `BURAYA_DRIVE_LINKI_EKLENECEK`
+**Drive linki:** https://drive.google.com/drive/folders/1pQU71sNYNI0HQ4juITC2njCjkNPfTqC6?usp=sharing
 
 | Dosya türü | Not |
 |---|---|
