@@ -1,0 +1,11 @@
+flowchart LR
+    YA["yardimci_araclar"] --> GH["gorev_haberlesme"]
+    GH --> PX["pixhawk"]
+    PX --> SH["sunucu_haberlesme"]
+    SH --> HS["gorev_hedef_secim"]
+    HS --> INT["gorev_intikal"]
+    HS --> QR["gorev_qr"]
+    HS --> HSS["gorev_hss"]
+    INT --> ANA["anafarta.py<br/>(giriş noktası)"]
+    QR --> ANA
+    HSS --> ANA

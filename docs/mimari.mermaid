@@ -1,0 +1,14 @@
+flowchart TD
+    UCAK["Uçak<br/>(ArduPlane / Pixhawk)"]
+    YKI["YKİ görev bilgisayarı<br/>(anafarta.py ve gorev_*.py)"]
+    AYKI["AYKI yer kontrol arayüzü<br/>(PyQt6)"]
+    JETSON["Jetson<br/>(kod.py)"]
+    RELAY["route_pc_relay.py<br/>(Rota PC)"]
+    SUNUCU["Yarışma sunucusu<br/>(10.0.0.10)"]
+
+    UCAK -- MAVLink --> YKI
+    UCAK -- MAVLink --> AYKI
+    YKI <-- "UDP / TCP" --> JETSON
+    AYKI <-- "UDP / TCP" --> YKI
+    JETSON -- "MPEG-TS / UDP" --> RELAY
+    RELAY -- unicast --> SUNUCU

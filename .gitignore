@@ -1,0 +1,14 @@
+# Model dosyaları (Drive'da tutulur)
+*.onnx
+*.engine
+qrdet-n*
+
+# Derleme ve önbellek
+__pycache__/
+*.pyc
+*.o
+*.so
+
+# Büyük veri
+tiles/
+recordings/

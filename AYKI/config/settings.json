@@ -1,0 +1,489 @@
+{
+  "cone_length": 200.0,
+  "cone_fov": 61.49999999999999,
+  "cone_back": 17.0,
+  "trail_seconds": 24.0,
+  "speed_mode": 0,
+  "gcs_speed_mode": 1,
+  "gcs_speed_value": 12.0,
+  "broadcast_ip": "127.0.0.1",
+  "broadcast_port": 37003,
+  "mp_out_ip": "127.0.0.1",
+  "mp_out_port": 38004,
+  "test_ip": "",
+  "test_port": 0,
+  "own_listen_port": 37005,
+  "enemy_listen_port": 37004,
+  "hud_stream_port": 37666,
+  "mav_conn_string": "udpin:0.0.0.0:14570",
+  "mav_source_system": 253,
+  "mav_target_system": 1,
+  "output_destinations": [
+    {
+      "command_enabled": true,
+      "enabled": true,
+      "ip": "127.0.0.1",
+      "label": "yki",
+      "port": 15045
+    },
+    {
+      "command_enabled": false,
+      "enabled": false,
+      "ip": "127.0.0.1",
+      "label": "yki2",
+      "port": 14571
+    }
+  ],
+  "fence_corners": [
+    [
+      37.98334,
+      41.82996
+    ],
+    [
+      37.97689,
+      41.83277
+    ],
+    [
+      37.98194,
+      41.84914
+    ],
+    [
+      37.98813,
+      41.84535
+    ]
+  ],
+  "virtual_p_yaw": 221,
+  "virtual_p_alt": 501,
+  "virtual_p_spd": 53,
+  "virtual_i_yaw": 7,
+  "virtual_i_alt": 0,
+  "virtual_i_spd": 0,
+  "QR_COORDS": {
+    "QR_LAT": 0.0,
+    "QR_LON": 0.0,
+    "QR_SOURCE": 0
+  },
+  "last_qr_params": {
+    "max_alt": 200.0,
+    "min_alt": 100.0,
+    "speed": 22.0,
+    "wind_dir": 232.79673767089844,
+    "wind_speed": 6.58,
+    "dive_angle": 65.0
+  },
+  "selected_waypoint_seq": 5,
+  "custom_params": [
+    {
+      "name": "YOLO_BBOX_MIN_COVERAGE",
+      "value": 1.0,
+      "type": "number",
+      "default": 1.0
+    },
+    {
+      "name": "YOLO_BBOX_FAR",
+      "value": 1.0,
+      "type": "number",
+      "default": 1.0
+    },
+    {
+      "name": "YOLO_BBOX_NEAR_SPEED",
+      "value": 7.0,
+      "type": "number",
+      "default": 7.0
+    },
+    {
+      "name": "YOLO_BBOX_NEAR_REPOSITION_ALT_OFFSET",
+      "value": 5.0,
+      "type": "number",
+      "default": 5.0
+    },
+    {
+      "name": "YOLO_BBOX_NEAR_YAW",
+      "value": 3.0,
+      "type": "number",
+      "default": 3.0
+    },
+    {
+      "name": "REPOSITION_ALT_OFFSET",
+      "value": 0.0,
+      "type": "number",
+      "default": 0.0
+    },
+    {
+      "name": "REPOSITION_ALT_INTERVAL",
+      "value": 0.1,
+      "type": "number",
+      "default": 0.1
+    },
+    {
+      "name": "REPOSITION_ALT_OFFSET_PERCENT",
+      "value": 15.0,
+      "type": "number",
+      "default": 15.0
+    },
+    {
+      "name": "TURN_SPEED_REDUCE",
+      "value": 0.3,
+      "type": "number",
+      "default": 0.3
+    },
+    {
+      "name": "TURN_SPEED_BANK_MAX",
+      "value": 45.0,
+      "type": "number",
+      "default": 45.0
+    },
+    {
+      "name": "YOLO_PROJECT_DISTANCE",
+      "value": 120.0,
+      "type": "number",
+      "default": 120.0
+    },
+    {
+      "name": "YOLO_PROJECT_DIST_DYNAMIC",
+      "value": 1.0,
+      "type": "number",
+      "default": 1.0
+    },
+    {
+      "name": "YOLO_PROJECT_DIST_MAX",
+      "value": 250.0,
+      "type": "number",
+      "default": 250.0
+    },
+    {
+      "name": "YOLO_PROJECT_DIST_MIN",
+      "value": 120.0,
+      "type": "number",
+      "default": 120.0
+    },
+    {
+      "name": "YOLO_PROJECT_DIST_GAIN",
+      "value": 1.2,
+      "type": "number",
+      "default": 1.2
+    },
+    {
+      "name": "SPEED_SLEW",
+      "value": 2.0,
+      "type": "number",
+      "default": 2.0
+    },
+    {
+      "name": "FOV_HORIZONTAL",
+      "value": 22.2,
+      "type": "number",
+      "default": 22.2
+    },
+    {
+      "name": "FOV_VERTICAL",
+      "value": 16.8,
+      "type": "number",
+      "default": 16.8
+    },
+    {
+      "name": "INTIKAL_PROJECT_DISTANCE_M",
+      "value": 40.0,
+      "type": "number",
+      "default": 40.0
+    },
+    {
+      "name": "INTIKAL_EQUALIZATION_DISTANCE",
+      "value": 120.0,
+      "type": "number",
+      "default": 120.0
+    },
+    {
+      "name": "INTIKAL_SPEED_OFFSET",
+      "value": 1.0,
+      "type": "number",
+      "default": 1.0
+    },
+    {
+      "name": "INTIKAL_ACCEL",
+      "value": 4.0,
+      "type": "number",
+      "default": 4.0
+    },
+    {
+      "name": "INTIKAL_DECEL",
+      "value": 1.2,
+      "type": "number",
+      "default": 1.2
+    },
+    {
+      "name": "INTIKAL_TUNING_POWER",
+      "value": 1.8,
+      "type": "number",
+      "default": 1.8
+    },
+    {
+      "name": "INTIKAL_TUNING_FACTOR",
+      "value": 0.0015,
+      "type": "number",
+      "default": 0.0015
+    },
+    {
+      "name": "INTIKAL_NEG_TUNING_FACTOR",
+      "value": 0.15,
+      "type": "number",
+      "default": 0.15
+    },
+    {
+      "name": "INTIKAL_NEG_TUNING_POWER",
+      "value": 1.0,
+      "type": "number",
+      "default": 1.0
+    },
+    {
+      "name": "INTIKAL_SPEED_SEND_MODE",
+      "value": 0.0,
+      "type": "number",
+      "default": 0.0
+    },
+    {
+      "name": "SPEED_CMD_INTERVAL",
+      "value": 0.1,
+      "type": "number",
+      "default": 0.1
+    },
+    {
+      "name": "GUIDED_SPEED_TYPE",
+      "value": 1.0,
+      "type": "number",
+      "default": 1.0
+    },
+    {
+      "name": "MIN_FLIGHT_ALT",
+      "value": 40.0,
+      "type": "number",
+      "default": 40.0
+    },
+    {
+      "name": "MAX_FLIGHT_ALT",
+      "value": 200.0,
+      "type": "number",
+      "default": 200.0
+    },
+    {
+      "name": "MAX_FLIGHT_SPEED",
+      "value": 22.0,
+      "type": "number",
+      "default": 22.0
+    },
+    {
+      "name": "MIN_FLIGHT_SPEED",
+      "value": 12.0,
+      "type": "number",
+      "default": 12.0
+    },
+    {
+      "name": "YOLO_YAW_RATE_P_FAR",
+      "value": 20.0,
+      "type": "number",
+      "default": 20.0
+    },
+    {
+      "name": "YOLO_YAW_RATE_P_NEAR",
+      "value": 15.0,
+      "type": "number",
+      "default": 15.0
+    },
+    {
+      "name": "YAW_RATE_MAX",
+      "value": 50.0,
+      "type": "number",
+      "default": 50.0
+    },
+    {
+      "name": "YAW_RATE_MIN",
+      "value": 8.0,
+      "type": "number",
+      "default": 8.0
+    },
+    {
+      "name": "YAW_DEADBAND",
+      "value": 2.0,
+      "type": "number",
+      "default": 2.0
+    },
+    {
+      "name": "YOLO_LOCK_DISTANCE",
+      "value": 70.0,
+      "type": "number",
+      "default": 70.0
+    },
+    {
+      "name": "YOLO_LOCK_COMMAND_INTERVAL",
+      "value": 0.1,
+      "type": "number",
+      "default": 0.1
+    },
+    {
+      "name": "YOLO_LOCK_CHASE_MARGIN_SPEED_UP",
+      "value": 3.0,
+      "type": "number",
+      "default": 3.0
+    },
+    {
+      "name": "YOLO_LOCK_CHASE_MARGIN_SPEED_DOWN",
+      "value": 4.0,
+      "type": "number",
+      "default": 4.0
+    },
+    {
+      "name": "",
+      "value": 0.0,
+      "type": "sep",
+      "default": 0.0
+    },
+    {
+      "name": "HEDEF_IRT_FARK",
+      "value": -5.0,
+      "type": "number",
+      "default": -5.0
+    },
+    {
+      "name": "",
+      "value": 0.0,
+      "type": "sep",
+      "default": 0.0
+    },
+    {
+      "name": "TECS_CLMB_MAX",
+      "value": 20.0,
+      "type": "number",
+      "default": 20.0
+    },
+    {
+      "name": "TECS_PITCH_MAX",
+      "value": 15.0,
+      "type": "number",
+      "default": 15.0
+    },
+    {
+      "name": "TECS_PITCH_MIN",
+      "value": -20.0,
+      "type": "number",
+      "default": -20.0
+    },
+    {
+      "name": "TECS_SINK_MAX",
+      "value": 5.0,
+      "type": "number",
+      "default": 5.0
+    },
+    {
+      "name": "TECS_SINK_MIN",
+      "value": 1.25,
+      "type": "number",
+      "default": 1.25
+    },
+    {
+      "name": "TECS_SPDWEIGHT",
+      "value": 1.0,
+      "type": "number",
+      "default": 1.0
+    },
+    {
+      "name": "TECS_VERT_ACC",
+      "value": 7.0,
+      "type": "number",
+      "default": 7.0
+    },
+    {
+      "name": "PTCH_LIM_MIN_DEG",
+      "value": -25.0,
+      "type": "number",
+      "default": -25.0
+    },
+    {
+      "name": "PTCH_LIM_MAX_DEG",
+      "value": 15.0,
+      "type": "number",
+      "default": 15.0
+    },
+    {
+      "name": "",
+      "value": 0.0,
+      "type": "sep",
+      "default": 0.0
+    },
+    {
+      "name": "TECS_CLMB_MAX_DEFAULT",
+      "value": 20.0,
+      "type": "number",
+      "default": 20.0
+    },
+    {
+      "name": "TECS_PITCH_MAX_DEFAULT",
+      "value": 15.0,
+      "type": "number",
+      "default": 15.0
+    },
+    {
+      "name": "TECS_PITCH_MIN_DEFAULT",
+      "value": -20.0,
+      "type": "number",
+      "default": -20.0
+    },
+    {
+      "name": "TECS_SINK_MAX_DEFAULT",
+      "value": 5.0,
+      "type": "number",
+      "default": 5.0
+    },
+    {
+      "name": "TECS_SINK_MIN_DEFAULT",
+      "value": 1.25,
+      "type": "number",
+      "default": 1.25
+    },
+    {
+      "name": "TECS_SPDWEIGHT_DEFAULT",
+      "value": 1.0,
+      "type": "number",
+      "default": 1.0
+    },
+    {
+      "name": "TECS_VERT_ACC_DEFAULT",
+      "value": 7.0,
+      "type": "number",
+      "default": 7.0
+    },
+    {
+      "name": "PTCH_LIM_MIN_DEG_DEFAULT",
+      "value": -25.0,
+      "type": "number",
+      "default": -25.0
+    },
+    {
+      "name": "PTCH_LIM_MAX_DEG_DEFAULT",
+      "value": 15.0,
+      "type": "number",
+      "default": 15.0
+    },
+    {
+      "name": "",
+      "value": 0.0,
+      "type": "sep",
+      "default": 0.0
+    },
+    {
+      "name": "SPEED_LOCK",
+      "value": 0.0,
+      "type": "number",
+      "default": 0.0
+    }
+  ],
+  "battery_voltage_min": 19.2,
+  "battery_voltage_max": 25.2,
+  "video_green_threshold": 1200.0,
+  "video_yellow_threshold": 100.0,
+  "widget_visibility": {
+    "wind": true,
+    "heading": false,
+    "throttle": true,
+    "altitude": true
+  }
+}
